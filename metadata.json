@@ -1,0 +1,8 @@
+{
+  "name": "MindPose Ai",
+  "description": "A personalized yoga plan generator powered by Gemini, featuring 3D visualization and text-to-speech guidance.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
